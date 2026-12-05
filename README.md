@@ -47,6 +47,3 @@ fe<div align="center">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manager02087&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=E5C158" height="155" alt="Top Languages" />
 </div>
 
-### 🌐 Languages
-
-`Uzbek (Native)` · `Russian (Professional)` · `English (Professional Working)`
