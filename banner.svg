@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Temur Shirinboyev — Data Analyst and Junior Data Scientist">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19" />
+      <stop offset="55%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#111C33" />
+    </linearGradient>
+
+    <!-- Subtle Gold Glow -->
+    <radialGradient id="goldGlow" cx="78%" cy="45%" r="38%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#E5C158" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle Cyan Glow -->
+    <radialGradient id="cyanGlow" cx="68%" cy="68%" r="34%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Area Fill Under Trend Curve -->
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.0" />
+    </linearGradient>
+
+    <!-- Gold Line Gradient -->
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#E5C158" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+
+    <!-- Subtle Grid Pattern -->
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.55" />
+    </pattern>
+
+    <!-- Clip for Rounded Card -->
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="300" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="1200" height="300" fill="url(#bgGrad)" />
+    <rect width="1200" height="300" fill="url(#grid)" />
+    <rect width="1200" height="300" fill="url(#goldGlow)" />
+    <rect width="1200" height="300" fill="url(#cyanGlow)" />
+
+    <!-- Subtle Top Accent Bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#goldLine)" />
+
+    <!-- Right-Side Data Science Visualization Panel -->
+    <g transform="translate(690, 34)">
+      <!-- Subtle Chart Frame -->
+      <rect x="0" y="0" width="465" height="232" rx="10" fill="#0D1322" fill-opacity="0.72" stroke="#1E293B" stroke-width="1.2" />
+
+      <!-- Chart Header Dots & Label -->
+      <circle cx="20" cy="18" r="4" fill="#E5C158" fill-opacity="0.85" />
+      <circle cx="34" cy="18" r="4" fill="#38BDF8" fill-opacity="0.85" />
+      <circle cx="48" cy="18" r="4" fill="#475569" />
+      <text x="68" y="22" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, monospace" font-size="11" fill="#94A3B8" letter-spacing="1.2">ANALYTICS · ML · BI TELEMETRY</text>
+
+      <!-- Horizontal Axis Guides -->
+      <line x1="24" y1="68" x2="440" y2="68" stroke="#1E293B" stroke-width="1" stroke-dasharray="3,4" />
+      <line x1="24" y1="112" x2="440" y2="112" stroke="#1E293B" stroke-width="1" stroke-dasharray="3,4" />
+      <line x1="24" y1="156" x2="440" y2="156" stroke="#1E293B" stroke-width="1" stroke-dasharray="3,4" />
+      <line x1="24" y1="200" x2="440" y2="200" stroke="#334155" stroke-width="1.2" />
+
+      <!-- Background Bar Histogram (Subtle Distribution) -->
+      <rect x="38" y="168" width="18" height="32" rx="2" fill="#1E3A5F" fill-opacity="0.65" />
+      <rect x="78" y="150" width="18" height="50" rx="2" fill="#1E3A5F" fill-opacity="0.65" />
+      <rect x="118" y="158" width="18" height="42" rx="2" fill="#1E3A5F" fill-opacity="0.65" />
+      <rect x="158" y="132" width="18" height="68" rx="2" fill="#1E3A5F" fill-opacity="0.7" />
+      <rect x="198" y="140" width="18" height="60" rx="2" fill="#1E3A5F" fill-opacity="0.7" />
+      <rect x="238" y="116" width="18" height="84" rx="2" fill="#1E3A5F" fill-opacity="0.75" />
+      <rect x="278" y="124" width="18" height="76" rx="2" fill="#1E3A5F" fill-opacity="0.75" />
+      <rect x="318" y="96" width="18" height="104" rx="2" fill="#1E3A5F" fill-opacity="0.8" />
+      <rect x="358" y="106" width="18" height="94" rx="2" fill="#1E3A5F" fill-opacity="0.8" />
+      <rect x="398" y="76" width="18" height="124" rx="2" fill="#1E3A5F" fill-opacity="0.85" />
+
+      <!-- Area Fill Under Trend Curve -->
+      <path d="M 32 178 C 80 165, 110 138, 165 142 C 215 146, 250 104, 305 110 C 355 115, 390 72, 434 56 L 434 200 L 32 200 Z" fill="url(#areaGrad)" />
+
+      <!-- Primary Trend Curve (Gold-Cyan Gradient) -->
+      <path d="M 32 178 C 80 165, 110 138, 165 142 C 215 146, 250 104, 305 110 C 355 115, 390 72, 434 56" fill="none" stroke="url(#goldLine)" stroke-width="3" stroke-linecap="round" />
+
+      <!-- Data Nodes on Curve -->
+      <circle cx="96" cy="150" r="4.5" fill="#0D1322" stroke="#38BDF8" stroke-width="2.2" />
+      <circle cx="165" cy="142" r="4.5" fill="#0D1322" stroke="#38BDF8" stroke-width="2.2" />
+      <circle cx="242" cy="117" r="4.5" fill="#0D1322" stroke="#E5C158" stroke-width="2.2" />
+      <circle cx="305" cy="110" r="4.5" fill="#0D1322" stroke="#E5C158" stroke-width="2.2" />
+      <circle cx="378" cy="84" r="5" fill="#0D1322" stroke="#E5C158" stroke-width="2.4" />
+      <circle cx="434" cy="56" r="5.5" fill="#E5C158" stroke="#0B0F19" stroke-width="2" />
+
+      <!-- Subtle K-Means Scatter Cluster Points (Top Left Inside Chart) -->
+      <circle cx="58" cy="78" r="2.5" fill="#38BDF8" fill-opacity="0.7" />
+      <circle cx="72" cy="64" r="3" fill="#38BDF8" fill-opacity="0.85" />
+      <circle cx="84" cy="82" r="2.2" fill="#38BDF8" fill-opacity="0.6" />
+      <circle cx="66" cy="92" r="2" fill="#38BDF8" fill-opacity="0.55" />
+      <circle cx="136" cy="70" r="2.5" fill="#E5C158" fill-opacity="0.75" />
+      <circle cx="150" cy="58" r="3" fill="#E5C158" fill-opacity="0.9" />
+      <circle cx="162" cy="74" r="2.2" fill="#E5C158" fill-opacity="0.6" />
+
+      <!-- Metric Pill Overlay -->
+      <rect x="292" y="34" width="148" height="24" rx="12" fill="#162033" stroke="#334155" stroke-width="1" />
+      <text x="366" y="50" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, monospace" font-size="10.5" font-weight="600" fill="#E5C158">Python · SQL · ML · BI</text>
+    </g>
+
+    <!-- Left-Side Executive Identity Block -->
+    <g transform="translate(56, 56)">
+      <!-- Eyebrow Tag -->
+      <rect x="0" y="0" width="332" height="26" rx="13" fill="#162033" stroke="#253552" stroke-width="1" />
+      <circle cx="16" cy="13" r="4" fill="#E5C158" />
+      <text x="29" y="17" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600" fill="#E5C158" letter-spacing="1.6">DATA ANALYST · JUNIOR DATA SCIENTIST</text>
+
+      <!-- Main Name -->
+      <text x="0" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="48" font-weight="700" fill="#F8FAFC" letter-spacing="-0.8">Temur Shirinboyev</text>
+
+      <!-- Value Proposition Tagline -->
+      <text x="0" y="126" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="400" fill="#94A3B8">Turning raw data into decision-ready business insights,</text>
+      <text x="0" y="151" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18.5" font-weight="400" fill="#94A3B8">predictive models, and scalable SQL &amp; BI systems.</text>
+
+      <!-- Subtle Divider Line -->
+      <line x1="0" y1="176" x2="120" y2="176" stroke="#E5C158" stroke-width="2" stroke-opacity="0.7" />
+
+      <!-- Location & Affiliation -->
+      <text x="0" y="204" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="500" fill="#CBD5E1">Tashkent, Uzbekistan  ·  Ajou University in Tashkent (IT Business)  ·  Team Lead @ EST-ERA</text>
+    </g>
+
+    <!-- Subtle Border Frame -->
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="14" ry="14" fill="none" stroke="#1E293B" stroke-width="1.5" />
+  </g>
+</svg>
