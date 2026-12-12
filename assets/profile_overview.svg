@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 362" width="1120" height="362" role="img" aria-label="Impact and Analytical Profile">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111C33" />
+      <stop offset="55%" stop-color="#0D1526" />
+      <stop offset="100%" stop-color="#090F1D" />
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E5C158" />
+      <stop offset="100%" stop-color="#E5C158" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="15%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#E5C158" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="15%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Row 1: 4 Executive KPI Cards -->
+  <!-- Card 1 -->
+  <g transform="translate(0, 0)">
+    <rect width="268" height="134" rx="14" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="1.2" />
+    <rect width="268" height="134" rx="14" fill="url(#goldGlow)" />
+    <rect x="20" y="0" width="110" height="2.5" rx="1.25" fill="url(#goldBar)" />
+    <!-- Mini Icon: Layers -->
+    <rect x="218" y="18" width="32" height="32" rx="8" fill="#17233B" stroke="#293855" stroke-width="1" />
+    <path d="M234 27 L242 31 L234 35 L226 31 Z M226 35 L234 39 L242 35" fill="none" stroke="#E5C158" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E5C158" letter-spacing="1.2">END-TO-END PROJECTS</text>
+    <text x="22" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#F8FAFC" letter-spacing="-0.5">4+</text>
+    <text x="22" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">ML · Segmentation · BI · SQL</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(284, 0)">
+    <rect width="268" height="134" rx="14" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="1.2" />
+    <rect width="268" height="134" rx="14" fill="url(#cyanGlow)" />
+    <rect x="20" y="0" width="110" height="2.5" rx="1.25" fill="url(#cyanBar)" />
+    <!-- Mini Icon: Database -->
+    <rect x="218" y="18" width="32" height="32" rx="8" fill="#17233B" stroke="#293855" stroke-width="1" />
+    <ellipse cx="234" cy="28" rx="7" ry="2.8" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+    <path d="M227 28 V38 C227 39.6 230.1 40.8 234 40.8 C237.9 40.8 241 39.6 241 38 V28 M227 33 C227 34.6 230.1 35.8 234 35.8 C237.9 35.8 241 34.6 241 33" fill="none" stroke="#38BDF8" stroke-width="1.5" />
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">DATA ARCHITECTURE</text>
+    <text x="22" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="35" font-weight="700" fill="#F8FAFC" letter-spacing="-0.5">11 Tables</text>
+    <text x="22" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">ACID PostgreSQL · EST-ERA</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(568, 0)">
+    <rect width="268" height="134" rx="14" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="1.2" />
+    <rect width="268" height="134" rx="14" fill="url(#goldGlow)" />
+    <rect x="20" y="0" width="110" height="2.5" rx="1.25" fill="url(#goldBar)" />
+    <!-- Mini Icon: Trend Chart -->
+    <rect x="218" y="18" width="32" height="32" rx="8" fill="#17233B" stroke="#293855" stroke-width="1" />
+    <path d="M226 39 L231 33 L235 36 L242 27 M238 27 H242 V31" fill="none" stroke="#E5C158" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E5C158" letter-spacing="1.2">TIME-SERIES SCOPE</text>
+    <text x="22" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="35" font-weight="700" fill="#F8FAFC" letter-spacing="-0.5">2014–25</text>
+    <text x="22" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">Official UZ Tourism &amp; Retail BI</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(852, 0)">
+    <rect width="268" height="134" rx="14" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="1.2" />
+    <rect width="268" height="134" rx="14" fill="url(#cyanGlow)" />
+    <rect x="20" y="0" width="110" height="2.5" rx="1.25" fill="url(#cyanBar)" />
+    <!-- Mini Icon: University Cap -->
+    <rect x="218" y="18" width="32" height="32" rx="8" fill="#17233B" stroke="#293855" stroke-width="1" />
+    <path d="M224 32 L234 27 L244 32 L234 37 Z M228 34.5 V39 C228 40.5 230.7 41.5 234 41.5 C237.3 41.5 240 40.5 240 39 V34.5" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="22" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#38BDF8" letter-spacing="1.2">EDUCATION</text>
+    <text x="22" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="35" font-weight="700" fill="#F8FAFC" letter-spacing="-0.5">B.Sc. AUT</text>
+    <text x="22" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5" fill="#94A3B8">IT Business · Tashkent (2024–28)</text>
+  </g>
+
+  <!-- Row 2: Split Executive Value & Telemetry -->
+  <!-- Left Card: Mission & Value -->
+  <g transform="translate(0, 150)">
+    <rect width="632" height="212" rx="14" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="1.2" />
+    <rect width="632" height="212" rx="14" fill="url(#goldGlow)" />
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#E5C158" letter-spacing="1.5">EXECUTIVE SUMMARY</text>
+    <text x="24" y="68" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC">I turn messy operational, retail, and economic datasets into</text>
+    <text x="24" y="92" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#F8FAFC">clear business decisions, validated ML models, and live BI.</text>
+    <line x1="24" y1="112" x2="608" y2="112" stroke="#1E293B" stroke-width="1" />
+    <circle cx="30" cy="136" r="3" fill="#E5C158" />
+    <text x="42" y="140" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Full lifecycle: SQL Extraction → Python EDA → ML Modeling → BI Dashboard</text>
+    <circle cx="30" cy="162" r="3" fill="#38BDF8" />
+    <text x="42" y="166" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Product &amp; data leadership as Team Lead @ Team EST (20 categories · 12 districts)</text>
+    <circle cx="30" cy="188" r="3" fill="#34D399" />
+    <text x="42" y="192" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Focused on Data Analytics, Data Science, and Business Intelligence impact</text>
+  </g>
+
+  <!-- Right Card: Quick Credentials -->
+  <g transform="translate(648, 150)">
+    <rect width="472" height="212" rx="14" fill="url(#cardBg)" stroke="url(#borderGlow)" stroke-width="1.2" />
+    <rect width="472" height="212" rx="14" fill="url(#cyanGlow)" />
+    <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.5">PROFILE SNAPSHOT</text>
+
+    <!-- Status Pill -->
+    <rect x="298" y="16" width="150" height="24" rx="12" fill="#052E16" stroke="#15803D" stroke-width="1" />
+    <circle cx="314" cy="28" r="4" fill="#22C55E" />
+    <text x="326" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#86EFAC" letter-spacing="0.6">OPEN TO WORK</text>
+
+    <text x="24" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">ROLE</text>
+    <text x="130" y="72" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F8FAFC">Data Analyst · Data Scientist</text>
+
+    <line x1="24" y1="88" x2="448" y2="88" stroke="#1E293B" stroke-width="1" />
+    <text x="24" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">LOCATION</text>
+    <text x="130" y="113" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#E2E8F0">Tashkent, Uzbekistan (UTC+5)</text>
+
+    <line x1="24" y1="129" x2="448" y2="129" stroke="#1E293B" stroke-width="1" />
+    <text x="24" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">LANGUAGES</text>
+    <text x="130" y="154" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#E2E8F0">Uzbek (Native) · English (B1) · Russian (A1)</text>
+
+    <line x1="24" y1="170" x2="448" y2="170" stroke="#1E293B" stroke-width="1" />
+    <text x="24" y="195" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#64748B">CORE STACK</text>
+    <text x="130" y="195" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E5C158">Python · SQL · scikit-learn · Tableau · BI</text>
+  </g>
+</svg>

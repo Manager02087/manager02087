@@ -1,8 +1,7 @@
-name: Auto-Update Latest Projects in README
+name: Auto-Sync Latest Repositories
 
 on:
   schedule:
-    # Runs automatically every 6 hours
     - cron: "0 */6 * * *"
   workflow_dispatch:
 
@@ -10,10 +9,10 @@ permissions:
   contents: write
 
 jobs:
-  update-readme:
+  update-profile:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout profile repository
         uses: actions/checkout@v4
 
       - name: Set up Python
@@ -21,21 +20,15 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Sync latest public repositories into README.md
+      - name: Update latest repositories SVG and README links
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: Manager02087
-          MAX_REPOS: "6"
         run: python scripts/update_readme.py
 
-      - name: Commit and push if README changed
+      - name: Commit and push if updated
         run: |
-          git config --local user.name "github-actions[bot]"
-          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [[ -n $(git status --porcelain README.md) ]]; then
-            git add README.md
-            git commit -m "chore: auto-sync latest GitHub repositories"
-            git push
-          else
-            echo "No changes to commit."
-          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/latest_repos.svg
+          git diff --staged --quiet || (git commit -m "chore: auto-sync latest repositories" && git push)

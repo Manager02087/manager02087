@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 292" width="1120" height="292" role="img" aria-label="Analytical Workflow and Stack">
+  <defs>
+    <linearGradient id="wfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#090F1D" />
+    </linearGradient>
+    <linearGradient id="wfBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Stage 01 -->
+  <g transform="translate(0, 0)">
+    <rect width="256" height="292" rx="14" fill="url(#wfBg)" stroke="url(#wfBorder)" stroke-width="1.2" />
+    <rect x="0" y="0" width="256" height="4" rx="2" fill="#3B82F6" />
+    <rect x="20" y="20" width="66" height="20" rx="10" fill="#172554" stroke="#1D4ED8" stroke-width="0.8" />
+    <text x="53" y="33.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#93C5FD" letter-spacing="1">STAGE 01</text>
+    <text x="20" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Data &amp; SQL</text>
+    <text x="20" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Extraction &amp; schema integrity</text>
+    <line x1="20" y1="100" x2="236" y2="100" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="20" y="116" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="131" r="3" fill="#60A5FA" />
+    <text x="45" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">PostgreSQL (pgAdmin 4)</text>
+
+    <rect x="20" y="154" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="169" r="3" fill="#60A5FA" />
+    <text x="45" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">MySQL · Relational SQL</text>
+
+    <rect x="20" y="192" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="207" r="3" fill="#60A5FA" />
+    <text x="45" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">1NF–3NF Normalization</text>
+
+    <rect x="20" y="230" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="245" r="3" fill="#60A5FA" />
+    <text x="45" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">JOINs · Subqueries · Excel</text>
+  </g>
+
+  <!-- Arrow 1->2 -->
+  <path d="M 262 146 L 282 146 M 276 140 L 282 146 L 276 152" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Stage 02 -->
+  <g transform="translate(288, 0)">
+    <rect width="256" height="292" rx="14" fill="url(#wfBg)" stroke="url(#wfBorder)" stroke-width="1.2" />
+    <rect x="0" y="0" width="256" height="4" rx="2" fill="#38BDF8" />
+    <rect x="20" y="20" width="66" height="20" rx="10" fill="#082F49" stroke="#0284C7" stroke-width="0.8" />
+    <text x="53" y="33.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC" letter-spacing="1">STAGE 02</text>
+    <text x="20" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Python &amp; EDA</text>
+    <text x="20" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Cleaning &amp; statistical discovery</text>
+    <line x1="20" y1="100" x2="236" y2="100" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="20" y="116" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="131" r="3" fill="#38BDF8" />
+    <text x="45" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">Python 3 · Clean Pipelines</text>
+
+    <rect x="20" y="154" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="169" r="3" fill="#38BDF8" />
+    <text x="45" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">pandas · Data Wrangling</text>
+
+    <rect x="20" y="192" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="207" r="3" fill="#38BDF8" />
+    <text x="45" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">NumPy · Vectorized Math</text>
+
+    <rect x="20" y="230" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="245" r="3" fill="#38BDF8" />
+    <text x="45" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">Jupyter Notebook · EDA</text>
+  </g>
+
+  <!-- Arrow 2->3 -->
+  <path d="M 550 146 L 570 146 M 564 140 L 570 146 L 564 152" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Stage 03 -->
+  <g transform="translate(576, 0)">
+    <rect width="256" height="292" rx="14" fill="url(#wfBg)" stroke="url(#wfBorder)" stroke-width="1.2" />
+    <rect x="0" y="0" width="256" height="4" rx="2" fill="#E5C158" />
+    <rect x="20" y="20" width="66" height="20" rx="10" fill="#422006" stroke="#A16207" stroke-width="0.8" />
+    <text x="53" y="33.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#FDE68A" letter-spacing="1">STAGE 03</text>
+    <text x="20" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">ML &amp; Clustering</text>
+    <text x="20" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Predictive &amp; cohort modeling</text>
+    <line x1="20" y1="100" x2="236" y2="100" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="20" y="116" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="131" r="3" fill="#E5C158" />
+    <text x="45" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">scikit-learn · ML Models</text>
+
+    <rect x="20" y="154" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="169" r="3" fill="#E5C158" />
+    <text x="45" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">K-Means · Unsupervised</text>
+
+    <rect x="20" y="192" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="207" r="3" fill="#E5C158" />
+    <text x="45" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">RFM Customer Scoring</text>
+
+    <rect x="20" y="230" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="245" r="3" fill="#E5C158" />
+    <text x="45" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">Baseline vs. ML Validation</text>
+  </g>
+
+  <!-- Arrow 3->4 -->
+  <path d="M 838 146 L 858 146 M 852 140 L 858 146 L 852 152" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Stage 04 -->
+  <g transform="translate(864, 0)">
+    <rect width="256" height="292" rx="14" fill="url(#wfBg)" stroke="url(#wfBorder)" stroke-width="1.2" />
+    <rect x="0" y="0" width="256" height="4" rx="2" fill="#10B981" />
+    <rect x="20" y="20" width="66" height="20" rx="10" fill="#064E3B" stroke="#059669" stroke-width="0.8" />
+    <text x="53" y="33.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#6EE7B7" letter-spacing="1">STAGE 04</text>
+    <text x="20" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">BI &amp; Architecture</text>
+    <text x="20" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">Executive visuals &amp; delivery</text>
+    <line x1="20" y1="100" x2="236" y2="100" stroke="#1E293B" stroke-width="1" />
+
+    <rect x="20" y="116" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="131" r="3" fill="#34D399" />
+    <text x="45" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">Tableau · KPI Dashboards</text>
+
+    <rect x="20" y="154" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="169" r="3" fill="#34D399" />
+    <text x="45" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">Streamlit · HTML Analytics</text>
+
+    <rect x="20" y="192" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="207" r="3" fill="#34D399" />
+    <text x="45" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">ERD · BPMN 2.0 · UML</text>
+
+    <rect x="20" y="230" width="216" height="30" rx="7" fill="#142038" stroke="#1E2D4A" stroke-width="1" />
+    <circle cx="34" cy="245" r="3" fill="#34D399" />
+    <text x="45" y="249" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" fill="#E2E8F0">Git · GitHub Actions</text>
+  </g>
+</svg>

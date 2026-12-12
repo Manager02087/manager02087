@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 548 240" width="548" height="240" role="img" aria-label="Uzbekistan Tourism &amp; Operations BI">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#090F1D" />
+    </linearGradient>
+    <radialGradient id="pGlow" cx="0%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="548" height="240" rx="14" fill="url(#pBg)" stroke="#24324B" stroke-width="1.3" />
+  <rect width="548" height="240" rx="14" fill="url(#pGlow)" />
+  <rect x="0" y="20" width="3.5" height="46" rx="1.75" fill="#34D399" />
+
+  <!-- Top Row: Domain Pill & Repo Link -->
+  <rect x="22" y="18" width="166" height="22" rx="11" fill="#142038" stroke="#34D399" stroke-opacity="0.45" stroke-width="1" />
+  <text x="105" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34D399" letter-spacing="0.8">BI &amp; DASHBOARDS</text>
+  <text x="526" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#94A3B8">IT_Project_Management_Project_2  ·  ★ 1</text>
+
+  <!-- Title -->
+  <text x="22" y="69" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#F8FAFC" letter-spacing="-0.2">Uzbekistan Tourism &amp; Operations BI</text>
+  <line x1="22" y1="84" x2="526" y2="84" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Problem / Method / Output -->
+  <text x="22" y="109" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#64748B">PROBLEM</text>
+  <text x="96" y="109" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Fragmented 2014–2025 regional tourism &amp; order data.</text>
+
+  <text x="22" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#38BDF8">METHOD</text>
+  <text x="96" y="135" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" fill="#CBD5E1">Zero-dependency Python ETL → HTML &amp; Streamlit BI.</text>
+
+  <text x="22" y="161" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" fill="#E5C158">OUTPUT</text>
+  <text x="96" y="161" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">Executive regional KPI dashboards &amp; automated tracking.</text>
+
+  <!-- Tech Pills -->
+  <rect x="22" y="192" width="68" height="24" rx="6" fill="#142038" stroke="#26354D" stroke-width="1" /><text x="56.0" y="208" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">Python</text>
+  <rect x="98" y="192" width="92" height="24" rx="6" fill="#142038" stroke="#26354D" stroke-width="1" /><text x="144.0" y="208" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">Streamlit</text>
+  <rect x="198" y="192" width="76" height="24" rx="6" fill="#142038" stroke="#26354D" stroke-width="1" /><text x="236.0" y="208" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">HTML BI</text>
+  <rect x="282" y="192" width="68" height="24" rx="6" fill="#142038" stroke="#26354D" stroke-width="1" /><text x="316.0" y="208" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" fill="#CBD5E1">Sheets</text>
+  <text x="526" y="208" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#34D399">View Repo →</text>
+</svg>
