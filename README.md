@@ -68,10 +68,10 @@
 <p align="center">
   <a href="https://github.com/Manager02087/EST-ERA_web"><code>↗ EST-ERA_web</code></a> &nbsp;·&nbsp;
   <a href="https://github.com/Manager02087/IT_Project_Management_Project_2"><code>↗ IT_Project_Management_Project_2</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Manager02087/IT-PM-2026"><code>↗ IT-PM-2026</code></a> &nbsp;·&nbsp;
   <a href="https://github.com/Manager02087/Numpy"><code>↗ Numpy</code></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Manager02087/DA-and-ML-Project-2"><code>↗ DA-and-ML-Project-2</code></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Manager02087/DA-and-ML"><code>↗ DA-and-ML</code></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Manager02087/System-Analysis-and-Design-SAD---Project-Plan"><code>↗ System-Analysis-and-Design-SAD---Project-Plan</code></a>
+  <a href="https://github.com/Manager02087/manager"><code>↗ manager</code></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Manager02087/DA-and-ML-Project-2"><code>↗ DA-and-ML-Project-2</code></a>
 </p>
 <!-- LATEST_REPOS_END -->
 
